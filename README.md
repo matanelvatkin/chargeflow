@@ -31,7 +31,7 @@ Make sure you have the following installed:
 2. Navigate to the project directory:
 
    ```bash
-   cd vite-react-ts-app
+   cd <to-youer-folder>
    ```
 
 3. Install the dependencies:

@@ -1,0 +1,1 @@
+// This file contains TypeScript declarations for Vite-specific environment variables.
